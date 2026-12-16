@@ -18,11 +18,11 @@ ML-powered career coaching and progression tracking platform.
 
 ### Flow.ai  
 Intelligent automation workflow builder.  
-**GitHub**: Can't upload source code for obvious puposes [flow.ai](https://app.flow.ai/)
+**GitHub**: Can't upload source code for obvious reasons [flow.ai](https://app.flow.ai/)
 
 ### KBFS  
 Secure knowledge-based file system for team memory and AI-driven documentation.  
-Private for obvious puposes
+Private for obvious reasons
 
 ### Interview Bot  
 AI-powered interview evaluator.  
